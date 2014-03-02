@@ -93,7 +93,7 @@ If the above artistic explanation was a little too refined for your taste, here 
 
 ### Sum
 This program repeatedly prompts for integers until a 'zero' is entered. It then adds together all its inputs and then prints out the result.    
-**C4 E4 D4 R ( E4 F4 D4 R ) C4 B4 ( C4 D4 C4 C4 G3 ( G4 E4 C4 ) D4 D4 ( E4 G4 C4 B3 A3 ) C4
+**C4 E4 D4 R ( E4 F4 D4 R ) C4 B4 ( C4 D4 C4 C4 G3 ( G4 E4 C4 ) D4 D4 ( E4 G4 C4 B3 A3 ) C4**
 
 **C4 E4 D4 R ( E4 F4 D4 R )**  
     Take input until user enters 0  
