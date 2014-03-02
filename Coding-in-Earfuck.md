@@ -55,7 +55,7 @@ The diligent student might study these examples in order to appreciate the wisdo
 * **C4 E4 G4 G4 G4 G4** has exactly the same effect.
 * **G4 F4 E4 D4 D4 D4** will cause an intensity of -2 in the -3rd emotional state.
 * **C4 D4 E4 D4 C4 C4** will produce an intensity of -1 in the 2nd emotional state (for it prepares the audience for the 3rd state, then for the 2nd by means of a decreasing note, and then repeats the note to produce the change in mood).
-* Similarly to the above, ** 4 F4 E4 D4 C4 C4** will result in the 1st degree of intensity in the -2nd emotional state. 
+* Similarly to the above, **C4 F4 E4 D4 C4 C4** will result in the 1st degree of intensity in the -2nd emotional state. 
 
 The canny musician knows that silence is as important as sound for a successful composition. The effect of silence is to evoke a response from the audience. The nature of this response depends on whether the audience has just been enlivened by an increasing note, or made more pensive by a decreasing one.
 
