@@ -16,7 +16,7 @@ Put a section of notes in **(** parenthesis **)** to indicate that it is played 
 The Earfuck note performer plays parenthesis as a halving in note length, to make for more natural-sounding pieces.
 Parenthesis should have spaces on either side.
 
-For an example, let's have a snippet from Ode to Joy:
+For an example, let's have a snippet from the delightful *Ode to Joy*:
 
 **D4 D4 E4 C4 D4 ( E4 F4 ) E4 C4 D4 ( E4 F4 ) E4 D4 C4 D4 G3 r**
 
