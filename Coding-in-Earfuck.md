@@ -1,12 +1,12 @@
 Congratulations on your interest in the Earfuck programming language. You have excellent taste.
 This page is a primer on how to write programs that are both functional and aestheticically appealing. By choosing Earfuck, you've taken the first step.
 
-### Getting started
+## Getting started
 
 If you haven't already picked up a copy of [VIBE](https://github.com/StefanKopieczek/Earfuck/wiki/VIBE-%E2%80%93-Visualizing-virtuosity), the graphical interface to Earfuck, you can grab a runnable JAR from our Downloads page [TODO - add link]. This is the easiest way to get started with writing Earfuck.
 Just double-click it to start up VIBE and begin your Earfuck journey.
 
-### A brief note on notation
+## A brief note on notation
 
 As you've probably gathered, Earfuck programs are simply single-voice pieces of music. For convenience, we use a simple-text based notation for pieces:
 * Notes are written as a letter name followed by an octave number: **C4  D2  G3**.
@@ -27,6 +27,17 @@ For an example, let's have a snippet from the delightful *Ode to Joy*:
 
 That's the boring bit out of the way – now on to the fun stuff!
 
-### Earfuck syntax
+## Earfuck syntax
+
+Earfuck can be understood in one of two ways. If you are an enlightened renaissance man (or woman) with poetry in your soul, you will appreciate the elegant symbolism of the following subsection.
+
+If you are an embittered and cynical heathen with no appreciation for art or beauty, [click here](#Soulless-and-boring-mechanical-details) to skip to the terse, brutalist, mechanical explanation.
+
+### Elegant, artistic interpretation ###
 
 TODO
+
+###Soulless and boring mechanical details
+
+Todo
+
