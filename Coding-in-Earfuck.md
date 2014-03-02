@@ -8,16 +8,17 @@ If you haven't already picked up a copy of [VIBE](https://github.com/StefanKopie
 ## A brief note on notation
 
 As you've probably gathered, Earfuck programs are simply single-voice pieces of music. For convenience, we use a simple-text based notation for Earfuck program, similar to many existing standards.
-* Notes are written as a letter name, followed by an octave number: <C4>  <D2>  <G3>.
-* Note Earfuck follows the convention that C is the lowest white note in an octave – so G4 is lower than A4. Thus C4 D4 E4 F4 G4 A4 B4 C5 is an ascending scale.
+* Notes are written as a letter name, followed by an octave number: **C4  D2  G3**.
+* Note Earfuck follows the convention that **C** is the lowest white note in an octave – so **G4** is lower than **A4**. Thus **C4 D4 E4 F4 G4 A4 B4 C5** is an ascending scale.
 * Use 'r' to indicate a rest.
 
-Put a section of notes in ( parenthesis ) to indicate that it is played faster than the surrounding notes. Earfuck only cares about relative changes in speed, so there's no need to be more precise than this.
+Put a section of notes in **(** parenthesis **)** to indicate that it is played faster than the surrounding notes. Earfuck only cares about relative changes in speed, so there's no need to be more precise than this.
 The Earfuck note performer plays parenthesis as a halving in note length, to make for more natural-sounding pieces.
 Parenthesis should have spaces on either side.
 
 For an example, let's have a snippet from Ode to Joy:
-D4 D4 E4 C4 D4 ( E4 F4 ) E4 C4 D4 ( E4 F4 ) E4 D4 C4 D4 G3 r
+
+**D4 D4 E4 C4 D4 ( E4 F4 ) E4 C4 D4 ( E4 F4 ) E4 D4 C4 D4 G3 r**
 
 ![Ode to Joy Score](http://i.imgur.com/zMmpHz8.png)
 
