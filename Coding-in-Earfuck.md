@@ -31,7 +31,7 @@ That's the boring bit out of the way – now on to the fun stuff!
 
 Earfuck can be understood in one of two ways. If you are an enlightened renaissance man (or woman) with poetry in your soul, you will appreciate the elegant symbolism of the following subsection.
 
-If you are an embittered and cynical heathen with no appreciation for art or beauty, [click here](#Soulless-and-boring-mechanical-details) to skip to the terse, brutalist, mechanical explanation.
+If you are an embittered and cynical heathen with no appreciation for art or beauty, [click here](https://github.com/StefanKopieczek/Earfuck/wiki/Coding-in-Earfuck#wiki-soulless-and-boring-mechanical-details) to skip to the terse, brutalist, mechanical explanation.
 
 ### Elegant, artistic interpretation ###
 
