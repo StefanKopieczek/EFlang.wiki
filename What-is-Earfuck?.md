@@ -17,12 +17,12 @@ Unlike Brainfuck, Earfuck commands are just sequences of musical notes. The Earf
 
 ### I love music, but I hate pointers! Can I still enjoy Earfuck?
 
-We're glad you asked that. In response to popular demand, we've created two higher-level languages – [EAR](https://github.com/StefanKopieczek/Earfuck/wiki/EAR-Orchestrating-opcodes) and [LOBE](https://github.com/StefanKopieczek/Earfuck/wiki/LOBE-Bach-to-basics) – which are similar to Assembly and BASIC respectively. These compile down to Earfuck, so you can appreciate the beautiful symphonies that your code produces, without having to got to the trouble of writing in Earfuck.
+We're glad you asked that. In response to popular demand, we've created two higher-level languages – [EAR](https://github.com/StefanKopieczek/Earfuck/wiki/EAR-%E2%80%93-orchestrating-opcodes) and [LOBE](https://github.com/StefanKopieczek/Earfuck/wiki/LOBE-%E2%80%93-bach-to-basics) – which are similar to Assembly and BASIC respectively. These compile down to Earfuck, so you can appreciate the beautiful symphonies that your code produces, without having to got to the trouble of writing in Earfuck.
 
 ### That sounds great, but I hate working on the command line!
 
 We think Earfuck should be easy to enjoy for everybody, even the command-line phobic. We wrote VIBE just for you – it's a fully-featured IDE (for some definition of 'fully', 'featured' and 'IDE') which incorporates LOBE, EAR and Earfuck into one accessible package. Try it out now [TODO]!
 
-### Your ear-based puns are really funny!
+### Your ear-based puns are excellent
 
 Thank you! It's nice to be appreciated!
