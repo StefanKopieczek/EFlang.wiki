@@ -20,6 +20,6 @@ We're glad you asked that. In response to popular demand, we've created two high
 
 We think Earfuck should be easy to enjoy for everybody, even the command-line phobic. We wrote VIBE just for you – it's a fully-featured IDE (for some definition of 'fully', 'featured' and 'IDE') which incorporates LOBE, EAR and Earfuck into one accessible package. Try it out now [TODO]!
 
-## Your ear-based puns are really funny!
+### Your ear-based puns are really funny!
 
-We thought so!
+Thank you!
