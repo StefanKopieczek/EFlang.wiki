@@ -25,4 +25,4 @@ We think Earfuck should be easy to enjoy for everybody, even the command-line ph
 
 ### Your ear-based puns are really funny!
 
-Thank you!
+Thank you! It's nice to be appreciated!
