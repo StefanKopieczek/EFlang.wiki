@@ -87,7 +87,7 @@ If the above artistic explanation was a little too refined for your taste, here 
 * A rest **R** will have one of two effects:
     * If the last change of pitch was upwards, we output the numerical value of the current cell.
     * If it was downwards, we prompt for an integer to store in the current cell.
-* Sections in **(** parenthesis **)** indicate faster sections, called 'encores'. These are played only if the current cell has a nonzero value. When the end of an encore section is reached, if the current cell is nonzero, it will be played again. This process repeats until the current cell is zero when the end of the encore section is reached.
+* Sections in **(** parenthesis **)** indicate faster sections, called 'encores'. These are played only if the current cell has a nonzero value. When the end of an encore section is reached, if the current cell is nonzero, it will be played again. This process repeats until the current cell is zero when the end of the encore section is reached. Encore sections can be nested to arbitrary depth.
 
 ## Worked examples
 
