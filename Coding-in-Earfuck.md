@@ -5,7 +5,7 @@ This page is a primer on how to write programs that are both functional and aest
 
 If you haven't already picked up a copy of [VIBE](https://github.com/StefanKopieczek/Earfuck/wiki/VIBE-%E2%80%93-Visualizing-virtuosity), the graphical interface to Earfuck, you can grab a runnable JAR from our Downloads page [TODO - add link]. Just double-click it to start up VIBE and begin your Earfuck journey.
 
-## A brief note on notation
+### A brief note on notation
 
 As you've probably gathered, Earfuck programs are simply single-voice pieces of music. For convenience, we use a simple-text based notation for Earfuck programs.
 * Notes are written as a letter name, followed by an octave number: **C4  D2  G3**.
