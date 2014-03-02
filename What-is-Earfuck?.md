@@ -1,6 +1,6 @@
 Do you find yourself frustrated with the limitations of modern programming languages? Do you long for a language with aesthetical considerations built in as a core language feature? Do you feel that language designers place too much emphasis on readable syntax? Do you find Brainfuck too easy to work with?
 
-If so, you're going to *love* Earfuck.
+If so, you're going to *love* Earfuck. [Click here](https://github.com/StefanKopieczek/Earfuck/wiki/Coding-in-Earfuck) for the details, or read on for a higher-level picture.
 
 ### Yes, but what ***is*** it?
 
