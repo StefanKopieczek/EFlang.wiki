@@ -113,5 +113,5 @@ This program repeatedly prompts for integers until a 'zero' is entered. It then 
 **( E4 G4 C4 ) B3 A3**  
     Move right until you find a 0, then back one  
 
-**) R4 R**  
+**) C4 R**  
     ENDWHILE, then output answer 
