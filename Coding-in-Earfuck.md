@@ -46,16 +46,16 @@ The musically-aware reader will already know, of course, that an individual note
 These two key facts give us all we need to shape the atmosphere of our (virtual) concert hall in whichever way we choose. 
 
 Playing a notes of successively increasing pitch will prepare the audience for changes in successively more positive emotions; and similarly, runs of decreasing pitch will prepare the audience for changes in a more negative emotion.
-For example, ** C4 D4 E4 ** will prepare the audience to have their 2nd emotional state influenced (if you'll forgive the crude nomenclature), and ** F4 E4 D4 C4 ** will ready them to have their -3rd state altered.
+For example, **C4 D4 E4** will prepare the audience to have their 2nd emotional state influenced (if you'll forgive the crude nomenclature), and **F4 E4 D4 C4** will ready them to have their -3rd state altered.
 
-Repetition of a note will produce a change in the current emotional state. Repetition of a note higher than the previous (e.g. ** C4 D4 D4 D4 **) will increase the intensity of the current emotional state; repetition of notes lower than the previous will deaden the intensity (e.g. ** D4 C4 C4 C4 **).
+Repetition of a note will produce a change in the current emotional state. Repetition of a note higher than the previous (e.g. **C4 D4 D4 D4**) will increase the intensity of the current emotional state; repetition of notes lower than the previous will deaden the intensity (e.g. **D4 C4 C4 C4**).
 
 The diligent student might study these examples in order to appreciate the wisdom of these instructions:
-* ** C4 D4 E4 E4 E4 E4 ** will cause an intensity of the 3rd degree in the 2nd emotional state.
-* ** C4 E4 G4 G4 G4 G4 ** has exactly the same effect.
-* ** G4 F4 E4 D4 D4 D4 ** will cause an intensity of -2 in the -3rd emotional state.
-* ** C4 D4 E4 D4 C4 C4 ** will produce an intensity of -1 in the 2nd emotional state (for it prepares the audience for the 3rd state, then for the 2nd by means of a decreasing note, and then repeats the note to produce the change in mood).
-* Similarly to the above, ** G4 F4 E4 D4 C4 C4 ** will result in the 1st degree of intensity in the -2nd emotional state. 
+* **C4 D4 E4 E4 E4 E4** will cause an intensity of the 3rd degree in the 2nd emotional state.
+* **C4 E4 G4 G4 G4 G4** has exactly the same effect.
+* **G4 F4 E4 D4 D4 D4** will cause an intensity of -2 in the -3rd emotional state.
+* **C4 D4 E4 D4 C4 C4** will produce an intensity of -1 in the 2nd emotional state (for it prepares the audience for the 3rd state, then for the 2nd by means of a decreasing note, and then repeats the note to produce the change in mood).
+* Similarly to the above, ** 4 F4 E4 D4 C4 C4** will result in the 1st degree of intensity in the -2nd emotional state. 
 
 The canny musician knows that silence is as important as sound for a successful composition. The effect of silence is to evoke a response from the audience. The nature of this response depends on whether the audience has just been enlivened by an increasing note, or made more pensive by a decreasing one.
 
@@ -64,13 +64,13 @@ In a pause following an increasing note, the audience will excitedly announce th
 "But!" I hear you say, "pitch and silence are all very well, but doesn't rhythm play an important part in any piece?"  
 Absolutely. In fact, the audience love increases in speed so much that the performers are obliged to repeat blocks of increased speed over and over again, until the intensity of the audience's emotional state at the end of the block is reduced to 0 – that is, they get bored. If an audience seems bored when an increased-rhythm block is reached, the performers will wisely choose to omit it altogether to avoid wearying the audience.
 For example, the following composition will excite the audience so much that the performers will be forced to play it indefinitely:
-> **C4 D4 D4 ( D4 )**
+* **C4 D4 D4 ( D4 )**
 
 The following composition will play the faster note twice:
-> ** C4 D4 D4 D4 E4 D4 ( D4 ) **
+* **C4 D4 D4 D4 E4 D4 ( D4 )**
 
 And the following composition will skip the fast block altogether (and a good thing too!):
-> ** C4 ( D#4 F1 F#1 F7 G#1 Bb1 B1 ) **
+* **C4 ( D#4 F1 F#1 F7 G#1 Bb1 B1 )**
 
 ###Soulless and boring mechanical details
 
