@@ -20,7 +20,7 @@ For an example, let's have a snippet from Ode to Joy:
 
 **D4 D4 E4 C4 D4 ( E4 F4 ) E4 C4 D4 ( E4 F4 ) E4 D4 C4 D4 G3 r**
 
-![Ode to Joy Score](http://i.imgur.com/zMmpHz8.png)
+![Ode to Joy Score](http://i.imgur.com/hg9EjAT.png)
 
 That's the boring bit out of the way – now on to the fun stuff!
 
