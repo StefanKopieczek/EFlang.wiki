@@ -13,11 +13,11 @@ The idea behind it is based on the better-known [Brainfuck](http://en.wikipedia.
 
 ### What does that have to do with musical notes?
 
-Unlike Brainfuck, Earfuck commands are just sequences of musical notes. The Earfuck interpreter steps through the notes in order, and performs instructions based in the changes in pitch and length relative to the previous note. See [TODO] for more details!
+Unlike Brainfuck, Earfuck commands are just sequences of musical notes. The Earfuck interpreter steps through the notes in order, and performs instructions based in the changes in pitch and length relative to the previous note. See [Coding in Earfuck](https://github.com/StefanKopieczek/Earfuck/wiki/Coding-in-Earfuck) for more details!
 
 ### I love music, but I hate pointers! Can I still enjoy Earfuck?
 
-We're glad you asked that. In response to popular demand, we've created two higher-level languages – EAR and LOBE – which are similar to Assembly and BASIC respectively. These compile down to Earfuck, so you can appreciate the beautiful symphonies that your code produces, without having to got to the trouble of writing in Earfuck.
+We're glad you asked that. In response to popular demand, we've created two higher-level languages – [EAR](https://github.com/StefanKopieczek/Earfuck/wiki/EAR-Orchestrating-opcodes) and [LOBE](https://github.com/StefanKopieczek/Earfuck/wiki/LOBE-Bach-to-basics) – which are similar to Assembly and BASIC respectively. These compile down to Earfuck, so you can appreciate the beautiful symphonies that your code produces, without having to got to the trouble of writing in Earfuck.
 
 ### That sounds great, but I hate working on the command line!
 
