@@ -3,7 +3,8 @@ This page is a primer on how to write programs that are both functional and aest
 
 ### Getting started
 
-If you haven't already picked up a copy of [VIBE](https://github.com/StefanKopieczek/Earfuck/wiki/VIBE-%E2%80%93-Visualizing-virtuosity), the graphical interface to Earfuck, you can grab a runnable JAR from our Downloads page [TODO - add link]. Just double-click it to start up VIBE and begin your Earfuck journey.
+If you haven't already picked up a copy of [VIBE](https://github.com/StefanKopieczek/Earfuck/wiki/VIBE-%E2%80%93-Visualizing-virtuosity), the graphical interface to Earfuck, you can grab a runnable JAR from our Downloads page [TODO - add link]. This is the easiest way to get started with writing Earfuck.
+Just double-click it to start up VIBE and begin your Earfuck journey.
 
 ### A brief note on notation
 
