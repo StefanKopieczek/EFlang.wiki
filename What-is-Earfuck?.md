@@ -21,7 +21,7 @@ We're glad you asked that. In response to popular demand, we've created two high
 
 ### That sounds great, but I hate working on the command line!
 
-We think Earfuck should be easy to enjoy for everybody, even the command-line phobic. We wrote VIBE just for you – it's a fully-featured IDE (for some definition of 'fully', 'featured' and 'IDE') which incorporates LOBE, EAR and Earfuck into one accessible package. Try it out now [TODO]!
+We think Earfuck should be easy to enjoy for everybody, even the command-line phobic. We wrote [VIBE](https://github.com/StefanKopieczek/Earfuck/wiki/VIBE-%E2%80%93-Visualizing-virtuosity) just for you – it's a fully-featured IDE (for some definition of 'fully', 'featured' and 'IDE') which incorporates LOBE, EAR and Earfuck into one accessible package. Give it a try!
 
 ### Your ear-based puns are excellent
 
