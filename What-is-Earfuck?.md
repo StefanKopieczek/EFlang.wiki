@@ -1,0 +1,27 @@
+# What is Earfuck?
+
+Do you find yourself frustrated with the limitations of modern programming languages? Do you long for a language with aesthetical considerations built in as a core language feature? Do you feel that language designers place too much emphasis on readable syntax? Do you find Brainfuck too easy to work with?
+
+If so, you're going to *love* Earfuck.
+
+## Yes, but what *is* it?
+
+It's a very simplistic programming language based around musical notes. Any single-voice melody is a valid Earfuck program – and the Earfuck parser will play back the notes as it reads them, so you can enjoy the aesthetic qualities of your code aurally as well as intellectually.
+
+The idea behind it is based on the better-known [Brainfuck](http://en.wikipedia.org/wiki/Brainfuck) – you have an array of memory cells which can hold any integer value, and a pointer head that can move along the tape, increment and decrement cells, and input and output cell values. 
+
+## What does that have to do with musical notes?
+
+Unlike Brainfuck, Earfuck commands are just sequences of musical notes. The Earfuck interpreter steps through the notes in order, and performs instructions based in the changes in pitch and length relative to the previous note. See [TODO] for more details!
+
+## I love music, but I hate pointers! Can I still enjoy Earfuck?
+
+We're glad you asked that. In response to popular demand, we've created two higher-level languages – EAR and LOBE – which are similar to Assembly and BASIC respectively. These compile down to Earfuck, so you can appreciate the beautiful symphonies that your code produces, without having to got to the trouble of writing in Earfuck.
+
+## That sounds great, but I hate working on the command line!
+
+We think Earfuck should be easy to enjoy for everybody, even the command-line phobic. We wrote VIBE just for you – it's a fully-featured IDE (for some definition of 'fully', 'featured' and 'IDE') which incorporates LOBE, EAR and Earfuck into one accessible package. Try it out now [TODO]!
+
+## Your ear-based puns are really funny!
+
+We thought so!
