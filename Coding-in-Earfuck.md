@@ -94,10 +94,10 @@ If the above artistic explanation was a little too refined for your taste, here 
 ### Sum
 This program repeatedly prompts for integers until a 'zero' is entered. It then adds together all its inputs and then prints out the result.
 
-**C4 E4 D4 R ( E4 F4 D4 R )**  - Takes input until user enters 0
-**C4 B3 (** WHILE cell to the left is not 0
-**C4 D4 C4 C4** Subtract one
-**G3 ( G4 E4 C4 )** Move left until you find a 0
-**D4 D4** Move right & add one (to answer cell)
-**( E4 G4 C4 ) B3 A3** Move right until you find a 0, then back one
-**) R4 R** // ENDWHILE, then output answer
+**C4 E4 D4 R ( E4 F4 D4 R )**  - Takes input until user enters 0  
+**C4 B3 (** WHILE cell to the left is not 0  
+**C4 D4 C4 C4** Subtract one  
+**G3 ( G4 E4 C4 )** Move left until you find a 0  
+**D4 D4** Move right & add one (to answer cell)  
+**( E4 G4 C4 ) B3 A3** Move right until you find a 0, then back one  
+**) R4 R** // ENDWHILE, then output answer  
