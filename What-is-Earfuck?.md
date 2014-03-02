@@ -2,7 +2,7 @@ Do you find yourself frustrated with the limitations of modern programming langu
 
 If so, you're going to *love* Earfuck.
 
-### Yes, but what **is** it?
+### Yes, but what ***is*** it?
 
 It's a very simplistic programming language based around musical notes. Any single-voice melody is a valid Earfuck program – and the Earfuck parser will play back the notes as it reads them, so you can enjoy the aesthetic qualities of your code aurally as well as intellectually.
 
