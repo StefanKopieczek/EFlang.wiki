@@ -7,7 +7,7 @@ If so, you're going to *love* Earfuck.
 It's a very simplistic programming language based around musical notes. Any single-voice melody is a valid Earfuck program – and the Earfuck parser will play back the notes as it reads them, so you can enjoy the aesthetic qualities of your code aurally as well as intellectually.
 
 For example, this program prompts for a sequence of numbers, terminated by '0', and sums them.
-![Program for adding a sequence of numbers](http://imgur.com/PvALUFt)
+![Program for adding a sequence of numbers](http://imgur.com/PvALUFt.png)
 
 The idea behind it is based on the better-known [Brainfuck](http://en.wikipedia.org/wiki/Brainfuck) – you have an array of memory cells which can hold any integer value, and a pointer head that can move along the tape, increment and decrement cells, and input and output cell values. 
 
