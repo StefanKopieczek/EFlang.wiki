@@ -1,6 +1,10 @@
 Congratulations on your interest in the Earfuck programming language. You have excellent taste.
 This page is a primer on how to write programs that are both functional and aestheticically appealing. By choosing Earfuck, you've taken the first step.
 
+## What's with the name?
+
+Earfuck is inspired by [[Brainfuck|https://en.wikipedia.org/wiki/Brainfuck]], an esoteric programming language developed by Urban Müller.
+
 ## Getting started
 
 If you haven't already picked up a copy of [[VIBE|VIBE-–-Visualizing-virtuosity]], the graphical interface to Earfuck, you can grab a runnable JAR from our Downloads page [TODO - add link]. This is the easiest way to get started with writing Earfuck.
