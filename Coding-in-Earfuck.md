@@ -1,5 +1,5 @@
 Congratulations on your interest in the Earfuck programming language. You have excellent taste.
-This page is a primer on how to write programs that are both functional and aestheticically appealing. By choosing Earfuck, you've taken the first step.
+This page is a primer on how to write programs that are both functional and aesthetically appealing. By choosing Earfuck, you've taken the first step.
 
 ## What's with the name?
 
